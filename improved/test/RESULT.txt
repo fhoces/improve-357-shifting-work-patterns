@@ -1,0 +1,24 @@
+Execution test on MADE UP files (FOR EXECUTION ONLY). No number from them is recorded.
+Fixed seeds; exact checks on noise-free files; 5-SE bounds on noisy files (false-failure chance below 1e-6).
+
+1. session rule gives the hand-computed hours (five-event example, exit then reopen inside the gap, the 10-minute switch, a session with no exit, a session across midnight Friday), both session builders: passed
+2. the three scripts finish on noise-free made-up files (--winsor none): passed
+2b. the two session builders (--start-on any, open) give the same weekly file: passed
+3. weekly session hours equal the planted hours in every worker-week: passed
+4. firm start dates follow the 25 percent rule (an early license 30 days before does not move them): passed
+5. the use indicator D equals the planted use in months 4 to 6 (use in months 1 to 3 alone does not count): passed
+6. the two workers without pre-period or experiment-period sessions are left out of the sample: passed
+7. the panel holds exactly the expected worker-weeks (holiday weeks, months 0 to 3, weeks after the firm's last week and outage weeks out): passed
+8. noise-free files: the IV returns the planted effect (to 1e-8): passed
+8b. noise-free files: the intent to treat equals the planted effect times the first stage (to 1e-8): passed
+8c. pre-period mean and SD across workers equal those of the planted hours (to 1e-9): passed
+8d. workers and worker-weeks columns equal the panel's counts: passed
+9. the three scripts finish on noisy made-up files with the default switches: passed
+10. noisy files: the IV lies within 5 standard errors of the planted effect (chance of a miss under a correct program below 1e-6): passed
+10b. noisy files: the intent to treat lies within 5 standard errors of the planted effect times the first stage (same bound): passed
+11. dummies check: intent to treat equals OLS with all the dummies (statsmodels, to 1e-8): passed
+11b. dummies check: clustered SE of the intent to treat equals statsmodels' (no small-sample factor, to 1e-8): passed
+11c. dummies check: IV coefficient and clustered SE equal 2SLS with all the dummies (dense algebra, to 1e-8): passed
+12. every output built from made-up files carries the MADE UP mark: passed
+13. --dof none, cluster and nested change only the standard errors, in the stated order: passed
+14. the scripts finish under every other switch (gap 10 and 20, exit ignored, floor month map, winsorizing by week and by firm two-sided, zero weeks dropped, activated denominator, no months dropped, floor month map with weeks 0 to 12 dropped by number): passed

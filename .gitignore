@@ -1,0 +1,5 @@
+improved/inputs/
+improved/gate/
+*.pdf
+*.parquet
+__pycache__/
