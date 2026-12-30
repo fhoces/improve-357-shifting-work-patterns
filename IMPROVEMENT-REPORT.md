@@ -5,8 +5,8 @@
 | Study | Shifting Work Patterns with Generative AI |
 | Authors | Eleanor W. Dillon, Sonia Jaffe, Nicole Immorlica and Christopher T. Stanton, 2025 |
 | Version used | NBER Working Paper 33795, revision of November 2025 (the accepted AER: Insights article was not seen) |
-| Census score before | 3 of 7: method described in detail, no code or data published |
-| Census score after | 4 of 7: code written by the census project, not run on the authors' data; mark "our code" |
+| Census score before | 2 of 6: method described in detail, no code or data published |
+| Census score after | 3 of 6: code written by the census project, not run on the authors' data; mark "our code" |
 | Date | 10 December 2026 |
 | Done by | Claude Opus 5.5 (search, plan, code and checks), under the census project's improvement protocol |
 | Cost | 6.83 dollars at list prices: 2.06 for the search and plan, 4.77 for the code and checks |
@@ -15,7 +15,7 @@
 The paper is a field experiment that gave Microsoft 365 Copilot to workers at several firms. Its main output (Table 2)
 is that Copilot cut time spent in Outlook by 2.03 hours a week among users (the intent to treat is 1.37 hours). The
 authors published no code and the data are private. This repository adds Python code for the chain from the raw reading
-events to that row of Table 2. The study moves from 3 to 4 of 7: code now exists, though it cannot be run without the
+events to that row of Table 2. The study moves from 2 to 3 of 6: code now exists, though it cannot be run without the
 data.
 
 ## 2. What the authors published
